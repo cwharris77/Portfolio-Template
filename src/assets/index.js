@@ -4,7 +4,6 @@ import logo from "./logo/logo-black.png";
 
 import me from "./personal/profile.png";
 
-import depthLogo from "./projects/logos/depth-logo.svg";
 import replayRadarLogo from "./projects/logos/replay-radar-logo.png";
 import scopedinLogo from "./projects/logos/scopedin-logo.png";
 
@@ -54,7 +53,6 @@ export {
   cloud,
   cybertrip,
   db,
-  depthLogo,
   diffdragon,
   frontend,
   gcp,

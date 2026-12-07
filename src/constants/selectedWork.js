@@ -1,4 +1,4 @@
-import { depthLogo, rallyboard, scopedinLogo, snapchat } from "../assets";
+import { rallyboard, scopedinLogo, snapchat } from "../assets";
 import { projects } from "./index";
 import { snapWorkLog } from "./snapWorkLog";
 import { workLog } from "./workLog";
@@ -38,15 +38,6 @@ const PERSONAL_EXTRAS = [
     demo: "https://scopedin.app",
     repo: "https://github.com/cwharris77/ScopedIn",
     logo: scopedinLogo,
-  },
-  {
-    title: "Depth",
-    oneLiner:
-      "A mobile-first NFL depth chart viewer for all 32 teams — tap a player on the field to see live stats pulled from ESPN's API.",
-    stack: ["Next.js", "Supabase", "TypeScript"],
-    demo: "https://depth-ashen.vercel.app",
-    repo: "https://github.com/cwharris77/depth",
-    logo: depthLogo,
   },
 ];
 
